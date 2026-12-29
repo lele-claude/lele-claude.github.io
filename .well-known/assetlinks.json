@@ -1,1 +1,1 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.leleclaude.capuchindepths","sha256_cert_fingerprints":["3B:31:A0:92:91:5B:DD:40:E0:92:48:DF:15:57:9B:67:9B:16:BA:21:41:87:56:E4:45:E9:27:4F:B7:BC:32:B8"]}}]
+[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.leleclaude.capuchindepths","sha256_cert_fingerprints":["B3:FD:7F:EB:4E:81:CA:D6:15:76:01:47:40:52:D1:FB:5C:19:47:5F:D2:29:D6:BA:37:EF:FD:2A:29:C3:E6:5C"]}}]
